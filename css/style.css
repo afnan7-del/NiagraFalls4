@@ -1,0 +1,115 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-image: 
+    linear-gradient(to bottom , rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.4)),
+    url('../image/falls1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    padding:0 40px;
+    font-family: sans-serif;
+    color: #fff;
+}
+header{
+   
+    height: 12%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+ header.logo span{
+    color: #e79b44;
+}
+header nav ul li{
+    display: inline-block;
+    padding: 25px;
+}
+header nav ul li a{
+    display: inline-block;
+    color: inherit;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.7s;
+}
+header nav ul li a:hover{
+    color:  #e79b44;
+    transform: scale(1.4);
+}
+.container{
+  
+    height: 88%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container main{
+    padding: 0 20px;
+    flex-basis: 50%;
+}
+.container main h1{
+    font-size: 50px;
+}
+.container main p{
+    font-size: 12px;
+    line-height: 18px;
+}
+.container main button{
+    width: 45%;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #e79b44;
+    margin-top: 20px;
+    font-weight: 600;
+     transition: 0.5s;
+     color: #e79b44; 
+}
+.container main button:hover{
+    background-color: transparent;
+    border: 2px solid #e79b44;
+    color: #e79b44;
+}
+aside{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.container aside{
+    flex-basis: 40%;
+}
+.card{
+    
+    margin: 10px;
+    width:140px;
+    height: 180px;
+    border-radius: 10px;
+    padding: 0 ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transition: 0.5s;
+}
+.card:hover{
+    transform: translateY(-10px);
+}
+.card-1{
+     background-image:url('../image/falls5.jpg') ;
+}
+.card-2{
+     background-image:url('../image/falls2.jpg') ;
+}
+.card-3{
+     background-image:url('../image/falls3.jpg') ;
+}
+.card-4{
+     background-image:url('../image/falls6.jpg') ;
+}

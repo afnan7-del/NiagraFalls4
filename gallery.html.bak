@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niagra Falls</title>
+    <link rel="stylesheet" href="../gallery/gallery.css">
+</head>
+<body>
+    <header>
+        <div class="start-header">
+            <div class="logo"><h3><span>N</span>iagra<span>F</span>alls</h3></div>
+            
+        </div>
+        <div class="end-header">
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">login</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">gallery</a></li>
+                    <li><a href="#">signup</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <h1>Niagara Falls: Nature’s Spectacular Water Show</h1>
+        <p>Visitors to Niagara Falls are greeted by breathtaking views of powerful waterfalls cascading into the river below. The mist rising from the falls creates rainbows on sunny days, while the surrounding parks and observation points offer perfect spots for photos and relaxing walks. Boat rides close to the falls give an unforgettable perspective of nature’s strength and beauty</p>
+        <button type="button">Let`s go</button>
+    </main>
+    <div class="container-image">
+        <div class="card card-1"></div>
+        <div class="card card-2"></div>
+        <div class="card card-3"></div>
+        <div class="card card-4"></div>
+    </div>
+</body>
+</html>
+
+

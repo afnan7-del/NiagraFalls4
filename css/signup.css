@@ -1,0 +1,99 @@
+:root{
+  --c1:#291C0E;
+  --c2:#6E473B;
+  --c3:#A78D78;
+  --c4:#BEB5A9;
+  --c5:#E1D4C2;
+}
+
+html,body,.page{ height:100%; }
+
+body{
+  color: var(--c5);
+}
+
+body::before{
+  content:"";
+  position:fixed; inset:0;
+  background-image:url("../image/falls1.jpg"); /* ← غيّر المسار */
+  background-size:cover; background-position:center;
+  z-index:-2;
+}
+body::after{
+  content:"";
+  position:fixed; inset:0;
+  background: linear-gradient(135deg, rgba(110,71,59,.45), rgba(41,28,14,.45));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index:-1;
+}
+
+.auth-card{
+  width:min(100%, 520px);
+  background: rgba(255,255,255,0.18);
+  border:1px solid rgba(255,255,255,0.25);
+  color: var(--c5);
+}
+
+header{
+height: 10%;
+width: 100%;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+}
+.end-header{
+    /* background-color: aquamarine; */
+}
+.start-header{
+    /* background-color: rgb(167, 215, 10); */
+    display: flex;
+    
+}
+.end-header nav ul li{
+    display:inline-block;
+    padding-left: 15px;
+    font-size: 12px;
+    
+}
+.start-header .logo span{
+    color: #e79b44;
+}
+.end-header nav ul li a{
+    text-decoration: none;
+    color: #ffffffe8;
+}
+.end-header nav ul li a:hover{
+    color: #e79b44;
+}
+
+.btn-accent{
+  background: var(--c3);
+  border-color: var(--c3);
+  color: #1b1b1b;
+  font-weight: 600;
+}
+.btn-accent:hover{ background: var(--c4); border-color: var(--c4); }
+
+.form-control{
+  background: rgba(255,255,255,0.32);
+  border: 1px solid rgba(255,255,255,0.55);
+  color:#1b1b1b;
+  transition: background .18s ease, transform .12s ease, box-shadow .18s ease;
+}
+.form-control:hover{
+  background: rgba(255,255,255,0.22);
+  transform: translateY(-1px);
+}
+.form-control:focus{
+  background: rgba(255,255,255,0.42);
+  border-color: var(--c4);
+  box-shadow: 0 0 0 .25rem rgba(190,181,169,.35);
+}
+
+.site-footer{
+  background: rgba(0,0,0,0.25);
+  color: var(--c5);
+  border-top: 1px solid rgba(255,255,255,.25);
+}
